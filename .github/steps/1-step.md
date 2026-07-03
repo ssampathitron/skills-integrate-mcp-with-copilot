@@ -111,7 +111,13 @@ Before we dive into MCP, let's start up our development environment and refamili
    }
    ```
 
-1. In the `.vscode/mcp.json` file, click the **Start** button and accept the prompt to authenticate with GitHub. This has just informed GitHub Copilot of the MCP server's capabilities.
+1. In current VS Code and GitHub Copilot builds, the inline **Start** button may not appear in `.vscode/mcp.json`.
+
+1. If you do see **Start**, click it and accept the prompt to authenticate with GitHub.
+
+1. If you do not see **Start**, open the Copilot Chat panel and run `/mcp reload`, then `/mcp show` to confirm the `github` server was discovered. If Copilot prompts you to authenticate, accept the prompt. If authentication is still needed, run `/mcp auth github`.
+
+   This informs GitHub Copilot of the MCP server's capabilities.
 
    <img width="350" alt="mcp.json file showing start button" src="https://github.com/user-attachments/assets/15a3d885-1c13-40b4-8d59-87b478ddd8a0" />
 
